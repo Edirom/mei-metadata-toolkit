@@ -47,7 +47,7 @@
             </xsl:for-each>
             
             <!-- 3. Subject: The topic of the resource -->
-            <xsl:for-each select="//mei:fileDesc/mei:titleStmt/mei:keywords">
+            <xsl:for-each select="//mei:fileDesc/mei:notesStmt/mei:annot[@type='keywords']">
                 <dc:subject>            
                     <xsl:copy-of select="@xml:lang"/>
                     <xsl:value-of select="."/>
