@@ -59,8 +59,8 @@
             </assert>
 
             <!-- Check for subjects -> DC field: subject -->
-            <assert test=".//mei:fileDesc/mei:titleStmt/mei:keywords" role="warning">
-                WARNING: Cannot derive dc:subject because no &lt;mei:keywords&gt; element is present.
+            <assert test=".//mei:fileDesc/mei:notesStmt/mei:annot[@type='keywords']" role="warning">
+                WARNING: Cannot derive dc:subject because no &lt;mei:annot[@type='keywords']&gt; element is present.
             </assert>
 
             <!-- Check for descriptions -> DC field: description -->
